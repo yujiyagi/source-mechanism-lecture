@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite it as below."
-title: "Source Mechanism: from waveforms to the fault and the seafloor (lecture slides, lecture note and Jupyter practice)"
+title: "Source Mechanism (lecture slides, lecture note and Jupyter practice)"
 type: software
 authors:
   - family-names: Yagi

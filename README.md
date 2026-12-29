@@ -1,4 +1,4 @@
-# Source Mechanism: from waveforms to the fault and the seafloor
+# Source Mechanism
 
 Lecture slides, lecture note and Jupyter practice prepared for the lecture "Source Mechanism" at the International Institute of Seismology and Earthquake Engineering (IISEE), Building Research Institute, Japan. Topics: focal mechanism, moment tensor inversion, centroid, and potency.
 
@@ -52,7 +52,7 @@ See [`LICENSE`](LICENSE).
 
 The licenses above do not cover these data. If you use them, cite the source.
 
-- Records in the slides and in Practice 3: data centers of the FDSN (EarthScope). Networks: EC (Instituto Geofísico, Escuela Politécnica Nacional, Ecuador), XF ([10.7914/SN/XF_2021](https://doi.org/10.7914/SN/XF_2021)), CM ([10.7914/SN/CM](https://doi.org/10.7914/SN/CM)), C1 ([10.7914/SN/C1](https://doi.org/10.7914/SN/C1)), GT ([10.7914/SN/GT](https://doi.org/10.7914/SN/GT)). This repository has no real records; Practice 3 downloads them.
+- Records in the slides and in Practice 3: data centers of the FDSN (EarthScope). Networks: EC (Instituto Geofísico, Escuela Politécnica Nacional, Ecuador), XF ([10.7914/SN/XF_2021](https://doi.org/10.7914/SN/XF_2021)), CM ([10.7914/SN/CM](https://doi.org/10.7914/SN/CM)), C1 ([10.7914/SN/C1](https://doi.org/10.7914/SN/C1)), GT ([10.7914/SN/GT](https://doi.org/10.7914/SN/GT)), IU ([10.7914/SN/IU](https://doi.org/10.7914/SN/IU)), II ([10.7914/SN/II](https://doi.org/10.7914/SN/II)). This repository has no real records; Practice 3 downloads them.
 - Earthquake information and moment tensors: U.S. Geological Survey, Northern California Earthquake Data Center, Global CMT (Dziewonski et al., 1981; Ekström et al., 2012), W-phase catalog of Duputel et al. (2012)
 - Plate boundaries: Bird (2003). Coastlines: Natural Earth
 
