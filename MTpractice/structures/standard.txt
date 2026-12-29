@@ -1,0 +1,6 @@
+# Standard structure for the practice (top to bottom; last line = half-space)
+# thickness(km) Vp(km/s) Vs(km/s) density(g/cm3) Qp  Qs
+  5.0   5.50  3.15  2.60   400  200
+ 13.0   6.10  3.52  2.75   600  300
+ 15.0   6.80  3.90  2.95   800  400
+  0.0   8.00  4.55  3.35  1200  600

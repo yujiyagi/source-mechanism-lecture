@@ -1,0 +1,6 @@
+# Thick sediment and thick crust
+# thickness(km) Vp(km/s) Vs(km/s) density(g/cm3) Qp  Qs
+  4.0   3.00  1.50  2.20   200  100
+ 20.0   5.80  3.35  2.70   600  300
+ 21.0   6.50  3.75  2.90   800  400
+  0.0   7.80  4.45  3.30  1200  600

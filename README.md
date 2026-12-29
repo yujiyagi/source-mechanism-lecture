@@ -1,2 +1,59 @@
-# source-mechanism-lecture
-Lecture slides, lecture note and Jupyter practice on earthquake source mechanisms and moment tensor inversion, prepared for the lecture at the International Institute of Seismology and Earthquake Engineering (IISEE), Building Research Institute, Japan.
+# Source Mechanism: from waveforms to the fault and the seafloor
+
+Lecture slides, lecture note and Jupyter practice prepared for the lecture "Source Mechanism" at the International Institute of Seismology and Earthquake Engineering (IISEE), Building Research Institute, Japan. Topics: focal mechanism, moment tensor inversion, centroid, and potency.
+
+Author: Yuji Yagi (University of Tsukuba). The author is responsible for the content.
+
+建築研究所 国際地震工学センター（IISEE）の講義用に作成したレクチャーノートと実習資料です。
+
+The lecture has one question: *in textbooks the method works; with real data it often does not. Why?* In the practice the program always gives an answer. You decide the conditions, and you decide how far you can trust the answer.
+
+## Contents
+
+| Folder | Content |
+|---|---|
+| `slides/` | 90 slides (PDF and PowerPoint) |
+| `note/` | lecture note: what the inversion program calculates (PDF) |
+| `MTpractice/` | four Jupyter notebooks, programs (Python) and synthetic records. Start with [`MTpractice/README.md`](MTpractice/README.md) |
+
+| Notebook | What you do |
+|---|---|
+| `1_conditions.ipynb` | Decide the frequency band, the structure, the sampling interval, velocity or displacement, and the errors of the data |
+| `2_problems.ipynb` | Records with problems, and an earthquake that is too large for a point source |
+| `3_real_earthquake.ipynb` | Download the records of a real earthquake, find the centroid, and write a report |
+| `4_potency.ipynb` | From a CMT solution to the potency and the uplift of the seafloor |
+
+## Start
+
+```
+git clone (address of this repository)
+cd source-mechanism-lecture
+pip install -r requirements.txt
+cd MTpractice
+jupyter lab
+```
+
+Without git: "Code" → "Download ZIP". Practice 3 needs the internet.
+
+**For teachers:** the answers and the time plan (in Japanese) are not in this repository. Please ask the author.
+
+## How to cite
+
+Use "Cite this repository" on GitHub (file `CITATION.cff`). The DOI will be written here after the first release.
+
+## License
+
+- Slides, note, text of the notebooks, figures and synthetic records: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Programs (`MTpractice/lib/*.py` and the code cells of the notebooks): MIT License
+
+See [`LICENSE`](LICENSE).
+
+## Data of other people
+
+The licenses above do not cover these data. If you use them, cite the source.
+
+- Records in the slides and in Practice 3: data centers of the FDSN (EarthScope). Networks: EC (Instituto Geofísico, Escuela Politécnica Nacional, Ecuador), XF ([10.7914/SN/XF_2021](https://doi.org/10.7914/SN/XF_2021)), CM ([10.7914/SN/CM](https://doi.org/10.7914/SN/CM)), C1 ([10.7914/SN/C1](https://doi.org/10.7914/SN/C1)), GT ([10.7914/SN/GT](https://doi.org/10.7914/SN/GT)). This repository has no real records; Practice 3 downloads them.
+- Earthquake information and moment tensors: U.S. Geological Survey, Northern California Earthquake Data Center, Global CMT (Dziewonski et al., 1981; Ekström et al., 2012), W-phase catalog of Duputel et al. (2012)
+- Plate boundaries: Bird (2003). Coastlines: Natural Earth
+
+All references are at the end of the slides and of the note.
