@@ -12,7 +12,7 @@ The lecture has one question: *in textbooks the method works; with real data it 
 
 | Folder | Content |
 |---|---|
-| `slides/` | 90 slides (PDF and PowerPoint) |
+| `slides/` | 91 slides (PDF and PowerPoint) |
 | `note/` | lecture note: what the inversion program calculates (PDF) |
 | `MTpractice/` | four Jupyter notebooks, programs (Python) and synthetic records. Start with [`MTpractice/README.md`](MTpractice/README.md) |
 
