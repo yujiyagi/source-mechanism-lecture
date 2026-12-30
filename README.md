@@ -23,15 +23,15 @@ The lecture has one question: *in textbooks the method works; with real data it 
 
 ## For researchers
 
-I made this material for a training course, but I hope that it is also useful for researchers who do moment tensor inversion.
+I made this material for a training course, but I hope that it is also useful for researchers who do source inversion (not only moment tensor inversion, but also rupture inversion).
 
-Behind Part 4 of the slides and Section 3 of the lecture note there is one question: **how should we think about the covariance matrix of the errors when we analyze waveforms recorded near the source?** These records need a band-pass filter, so the errors at neighboring times are not independent. The velocity structure is not exact, so the errors of the Green's functions are often larger than the noise. The lecture note describes my own attempt to answer this question. The covariance matrix is the sum of three parts, and all of them are made from the observed records:
+It is known that the covariance matrix of the errors is important in source inversion, both in rupture inversion (Yagi and Fukahata, [2008](https://doi.org/10.1111/j.1365-246X.2008.03884.x)) and in moment tensor inversion (Duputel et al., [2012](https://doi.org/10.1111/j.1365-246X.2012.05554.x)). Behind Part 4 of the slides and Section 3 of the lecture note there is one question: **how should we think about the covariance matrix of the errors when we analyze waveforms recorded near the source?** These records need a band-pass filter, so the errors at neighboring times are not independent. The velocity structure is not exact, so the errors of the Green's functions are often larger than the noise. The lecture note describes my own attempt to answer this question. The covariance matrix is the sum of three parts, and all of them are made from the observed records:
 
-- noise, measured before the earthquake
-- time error: the Rayleigh wave and the Love wave are late or early, separately
-- shape error: the size and the form of the wave are different
+- **Noise.** The matrix is calculated from the record before the earthquake, as in earlier studies of moment tensor inversion (Vackář et al., [2017](https://doi.org/10.1093/gji/ggx158); see also Mustać and Tkalčić, [2016](https://doi.org/10.1093/gji/ggv458)).
+- **Time error: the wave comes early or late.** This is based on the idea of Hallo and Gallovič ([2016](https://doi.org/10.1093/gji/ggw320)): the covariance of waves that are moved by a random time. In their method, all components of one station move together. I improved this idea so that the velocity errors of the two surface waves can be different: the Rayleigh wave and the Love wave move separately.
+- **Shape error: the size and the form of the wave are different.** This is a new formulation made for this material. It keeps the essence of Yagi and Fukahata ([2011](https://doi.org/10.1111/j.1365-246X.2011.05043.x)) and Duputel et al. (2012).
 
-The time error uses the idea of Hallo and Gallovič ([2016](https://doi.org/10.1093/gji/ggw320)). The shape error is a new formulation made for this material. It keeps the essence of Yagi and Fukahata ([2011](https://doi.org/10.1111/j.1365-246X.2011.05043.x)) and Duputel et al. ([2012](https://doi.org/10.1111/j.1365-246X.2012.05554.x)). The sizes of the two errors are my choices. I tested them with synthetic records and a few real earthquakes only.
+The sizes of the time error and the shape error are my choices. I tested them with synthetic records and a few real earthquakes only.
 
 If this idea is developed further, potency density tensor inversion (PDTI; Shimizu et al., 2020; Yagi and Sato, 2026) with records near the source may become possible. This is not tested yet.
 
