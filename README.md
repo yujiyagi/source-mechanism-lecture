@@ -4,8 +4,6 @@ Lecture slides, lecture note and Jupyter practice prepared for the lecture "Sour
 
 Author: Yuji Yagi (University of Tsukuba). The author is responsible for the content.
 
-建築研究所 国際地震工学センター（IISEE）の講義用に作成したレクチャーノートと実習資料です。
-
 The lecture has one question: *in textbooks the method works; with real data it often does not. Why?* In the practice the program always gives an answer. You decide the conditions, and you decide how far you can trust the answer.
 
 ## Contents
@@ -36,8 +34,6 @@ Behind Part 4 of the slides and Section 3 of the lecture note there is one quest
 The time error uses the idea of Hallo and Gallovič ([2016](https://doi.org/10.1093/gji/ggw320)). The shape error is a new formulation made for this material. It keeps the essence of Yagi and Fukahata ([2011](https://doi.org/10.1111/j.1365-246X.2011.05043.x)) and Duputel et al. ([2012](https://doi.org/10.1111/j.1365-246X.2012.05554.x)). The sizes of the two errors are my choices. I tested them with synthetic records and a few real earthquakes only.
 
 If this idea is developed further, potency density tensor inversion (PDTI; Shimizu et al., 2020; Yagi and Sato, 2026) with records near the source may become possible. This is not tested yet.
-
-この資料は研修の講義用に作成しましたが、モーメントテンソルインバージョンを行う研究者にも役立つ内容になっていると思います。近地波形の解析で、誤差の共分散行列をどのように考えればよいのか、という問いについて、私なりに考えたことをまとめました（講義ノートの3章）。これを発展させれば、近地のデータを使ったポテンシー密度テンソルインバージョン（PDTI）が可能になるかもしれません。
 
 ## Start
 
